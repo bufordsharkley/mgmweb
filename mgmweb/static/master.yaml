@@ -1,3 +1,197 @@
+- month: November 2026
+  status: ranked
+  films:
+  - title: Godzilla Minus Zero
+    year: 2026
+    director:
+    - Takashi Yamazaki
+    stubz:
+      date: 2026-11-03
+      venue: AMC Metreon 16
+    ranking: 16
+    tier: II-C
+  - title: The Grand Duke's Finances
+    year: 1924
+    director:
+    - F.W. Murnau
+    ranking: 20
+    tier: II-C
+  - title: Le Magnifique
+    year: 1973
+    director:
+    - Philippe de Broca
+    ranking: 9
+    tier: II-B
+  - title: Fjord
+    year: 2026
+    director:
+    - Cristian Mungiu
+    stubz:
+      date: 2026-11-05
+      venue: ROXIE
+    ranking: 22
+    tier: III-A
+  - title: Godzilla Raids Again
+    year: 1955
+    director:
+    - Motoyoshi Oda
+    ranking: 10
+    tier: II-B
+  - title: Fatherland
+    year: 2026
+    director:
+    - Paweł Pawlikowski
+    stubz:
+      date: 2026-11-09
+      venue: ROXIE
+    ranking: 18
+    tier: II-C
+  - title: The Only Living Pickpocket in New York
+    year: 2026
+    director:
+    - Noah Segan
+    stubz:
+      date: 2026-11-10
+      venue: Cinemark Century 20 Daly City
+    ranking: 24
+    tier: III-B
+  - title: Wild Horse Nine
+    year: 2026
+    director:
+    - Martin McDonagh
+    stubz:
+      date: 2026-11-10
+      venue: Cinemark Century 20 Daly City
+    ranking: 6
+    tier: II-B
+  - title: Quattro Noza
+    year: 2003
+    director:
+    - Joey Curtis
+    ranking: 2
+    tier: II-Aa
+  - title: Once Upon a Time in Harlem
+    year: 2026
+    director:
+    - William Greaves
+    - David Greaves
+    stubz:
+      date: 2026-11-14
+      venue: ROXIE
+    ranking: 13
+    tier: II-C
+  - title: Wildwood
+    year: 2026
+    director:
+    - Travis Knight
+    stubz:
+      date: 2026-11-17
+      venue: Cinemark Century 20 Daly City
+    ranking: 19
+    tier: II-C
+  - rewatch: The Devils (1971)
+    stubz:
+      date: 2026-11-18
+      venue: ROXIE
+    ranking: 1
+    tier: II-A
+  - title: Chicago
+    year: 2002
+    director:
+    - Rob Marshall
+    stubz:
+      date: 2026-11-18
+      venue: ROXIE
+    ranking: 14
+    tier: II-C
+  - title: The Entity
+    year: 1982
+    director:
+    - Sidney J. Furie
+    ranking: 25
+    tier: III-C
+  - title: Asako I & II
+    year: 2018
+    director:
+    - Ryusuke Hamaguchi
+    stubz:
+      date: 2026-11-22
+      venue: New People Cinema
+    ranking: 5
+    tier: II-B
+  - title: A Little Romance
+    year: 1979
+    director:
+    - George Roy Hill
+    ranking: 15
+    tier: II-C
+  - title: The White Balloon
+    year: 1995
+    director:
+    - Jafar Panahi
+    ranking: 7
+    tier: II-B
+  - title: True Stories
+    year: 1986
+    director:
+    - David Byrne
+    stubz:
+      date: 2026-11-24
+      venue: Alamo Drafthouse Mountain View
+    ranking: 8
+    tier: II-B
+  - title: The Whistle at Eaton Falls
+    year: 1951
+    director:
+    - Robert Siodmak
+    ranking: 4
+    tier: II-B
+  - title: Royal Wedding
+    year: 1951
+    director:
+    - Stanley Donen
+    ranking: 21
+    tier: III-A
+  - title: Strategic Air Command
+    year: 1955
+    director:
+    - Anthony Mann
+    ranking: 23
+    tier: III-B
+  - title: Two O'Clock Courage
+    year: 1945
+    director:
+    - Anthony Mann
+    ranking: 3
+    tier: II-A
+  - title: CQ
+    year: 2001
+    effective_year: 2002
+    director:
+    - Roman Coppola
+    ranking: 11
+    tier: II-B
+  - title: Play Misty for Me
+    year: 1971
+    director:
+    - Clint Eastwood
+    ranking: 17
+    tier: II-C
+  - title: Wedding in White
+    year: 1972
+    director:
+    - William Fruet
+    ranking: 12
+    tier: II-C
+  tiers:
+    I: 0
+    II-A: 3
+    II-B: 8
+    II-C: 9
+    III-A: 2
+    III-B: 2
+    III-C: 1
+    IV: 0
 - month: October 2026
   status: ranked
   films:
@@ -153,7 +347,7 @@
     - Jane Schoenbrun
     stubz:
       date: 2026-09-01
-      venue: Alamo Drafthouse New Mission
+      venue: Alamo Drafthouse Mountain View
     ranking: 21
     tier: III-A
   - title: Caged
@@ -295,7 +489,7 @@
     - Kevin Walker
     stubz:
       date: 2026-09-22
-      venue: Alamo Drafthouse New Mission
+      venue: Alamo Drafthouse Mountain View
     ranking: 3
     tier: II-A
   - title: Armageddon
